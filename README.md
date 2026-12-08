@@ -18,3 +18,5 @@ npm run build
 ```
 
 Le dossier `dist` contient le site statique à déposer sur un hébergement de fichiers.
+
+Le site public est construit automatiquement à chaque envoi sur `main` : https://helo25-marce.github.io/voteassist/
