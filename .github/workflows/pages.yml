@@ -31,9 +31,7 @@ jobs:
       - name: Install
         run: npm ci
       - name: Build
-        run: npm run build
-        env:
-          GITHUB_PAGES: 'true'
+        run: npx tsc -b && npx vite build --mode ghpages
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
